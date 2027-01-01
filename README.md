@@ -1,3 +1,4 @@
+
 # thodic
 This package is home to 'operand', a general-purpose symbolic computation & rewrite engine.  The outer package is called 'thodic' (from 'methodic', in reference to the architechture of the rewrite engine in ᴛʀᴀɴꜱꜰᴏʀᴍ.py).  It grants access to the dependency modules 'abcd' (mathematical domains integrated into python’s typing system), and 'futilities' (mini-modules for utilities ∋ nested indexing [nestedindextensions], function- and class-object manipulation [miscellaneous_debris], function space permutations [functions], and syntax tricks).
 
@@ -30,56 +31,56 @@ f"{<parent directory>}/" + ...
 "thodic/" + ...
 | ★ "futilities/" + ...
 |    |  → Various utility submodules.
->>> • "aliases.py"
->>>   → Nonstandard builtin types as globals named after their .__name__ attributes.  So,
->>>     types.FunctionType is aliases.function, type(iter(tuple())) is aliases.tuple_iterator, etc..
->>> • "functions.py"
->>>   → Collection of essential math/mathlike functions with a focus on mapping out the
->>>     combinations and permutations across the overal configuration space of functions.
->>> • "miscellaneous_debris.py"
->>>   → A hodgepodge of various tools and utilities; mostly for development and backend.
->>> • "nestedindextensions.py"
->>>   → Definitions for nested indexing protocol for irregular tree structures.  Enables 
->>>     expression tuple manipulation/node-access/traversal, and a secret ingredient of the 
->>>     rewrite engine.
->>> • "syntax_tricks.py"
->>>   → Convenience types which misuse python operators and syntax in creative ways.  Defines
->>>     the infix type which emulates optimized custom operator definition.
+|    |    • "aliases.py"
+|    |      → Nonstandard builtin types as globals named after their .__name__ attributes.  So,
+|    |        types.FunctionType is aliases.function, type(iter(tuple())) is aliases.tuple_iterator, etc..
+|    |    • "functions.py"
+|    |      → Collection of essential math/mathlike functions with a focus on mapping out the
+|    |        combinations and permutations across the overal configuration space of functions.
+|    |    • "miscellaneous_debris.py"
+|    |      → A hodgepodge of various tools and utilities; mostly for development and backend.
+|    |    • "nestedindextensions.py"
+|    |      → Definitions for nested indexing protocol for irregular tree structures.  Enables 
+|    |        expression tuple manipulation/node-access/traversal, and a secret ingredient of the 
+|    |        rewrite engine.
+|    |    • "syntax_tricks.py"
+|    |      → Convenience types which misuse python operators and syntax in creative ways.  Defines
+|    |        the infix type which emulates optimized custom operator definition.
 | ★ "abcd/" + ...
 |    |  → Domain system built upon python’s abstract base class and typing features.
->>> • "_abcd_.py"
->>>   → Core definitions for ABCD (Abstract Base Class Domain) structures.
->>> • "_numbers_abcd_.py"
->>>   → Alternative to the numbers module based on ABCDMeta instead of ABCMeta
->>> • "_collections_abcd_.py"
->>>   → Alternative to the collections.abc module based on ABCDMeta instead of ABCMeta
->>> • "_mathdomains_abcd_.py"
->>>   → Imports from the other 3 submodules and makes things more mathematical
->>> • "sorting.py"
->>>   → Defines a modest system for sorting domains into an intuitive hierarchy
->>> [† Everything imports directly from thodic.abcd; no need to access the submodules]
+|    |    • "_abcd_.py"
+|    |      → Core definitions for ABCD (Abstract Base Class Domain) structures.
+|    |    • "_numbers_abcd_.py"
+|    |      → Alternative to the numbers module based on ABCDMeta instead of ABCMeta
+|    |    • "_collections_abcd_.py"
+|    |      → Alternative to the collections.abc module based on ABCDMeta instead of ABCMeta
+|    |    • "_mathdomains_abcd_.py"
+|    |      → Imports from the other 3 submodules and makes things more mathematical
+|    |    • "sorting.py"
+|    |      → Defines a modest system for sorting domains into an intuitive hierarchy
+|    |    [† Everything imports directly from thodic.abcd; no need to access the submodules]
 | ★ "operand/" + ...
 |    |  → The primary module.  Optimized and flexible symbolic system for working with mathematical
->>>    expressions, formulas, equations, etc.  The expression construction is lightning fast, and the 
->>>    boilerplate is minimal and flexible, while still supporting the standard matematical paradigm.
->>> • "ᴋᴇʀɴ.py"
->>>   → Minimal initializer for the module.  Exists mostly to enable “ from ᴋᴇʀɴ import
->>>     Unknown, Undefined ” for use in other projects.
->>> • "ᴏᴘꜱ.py"
->>>   → Defines the ‘opjoint’ operator token type and initializes the suite of core operators.
->>> • "ᴄᴏʀᴇ.py"
->>>   → Main engine for the module.  Defines the symbolic expression and operand types, 
->>>     ‘optupl’ and ‘opstr’.
->>> • "ᴛʀᴀɴꜱꜰᴏʀᴍ.py"
->>>   → Defines the rewrite system, which uses a blend of builtin method object manipulation
->>>     and proprietary nested-indexing from futilities.nestindextensions for accurate and
->>>     swift copying and transforming of expression trees.  It was designed with customization
->>>     and optimization in mind, and it succeeds at both.
->>> • "ᴛᴘʟ.py"
->>>   → Defines the nested tuple type that optupl inherits from.  Very minimal so it may be ported
->>>     to other projects which handle nested tree structures.
->>> • "ᴅᴀᴛᴀ.py"
->>>   → Loads operator data from a .csv file to be used in ᴏᴘꜱ.py
+|    |       expressions, formulas, equations, etc.  The expression construction is lightning fast, and the 
+|    |       boilerplate is minimal and flexible, while still supporting the standard matematical paradigm.
+|    |    • "ᴋᴇʀɴ.py"
+|    |      → Minimal initializer for the module.  Exists mostly to enable “ from ᴋᴇʀɴ import
+|    |        Unknown, Undefined ” for use in other projects.
+|    |    • "ᴏᴘꜱ.py"
+|    |      → Defines the ‘opjoint’ operator token type and initializes the suite of core operators.
+|    |    • "ᴄᴏʀᴇ.py"
+|    |      → Main engine for the module.  Defines the symbolic expression and operand types, 
+|    |        ‘optupl’ and ‘opstr’.
+|    |    • "ᴛʀᴀɴꜱꜰᴏʀᴍ.py"
+|    |      → Defines the rewrite system, which uses a blend of builtin method object manipulation
+|    |        and proprietary nested-indexing from futilities.nestindextensions for accurate and
+|    |        swift copying and transforming of expression trees.  It was designed with customization
+|    |        and optimization in mind, and it succeeds at both.
+|    |    • "ᴛᴘʟ.py"
+|    |      → Defines the nested tuple type that optupl inherits from.  Very minimal so it may be ported
+|    |        to other projects which handle nested tree structures.
+|    |    • "ᴅᴀᴛᴀ.py"
+|    |      → Loads operator data from a .csv file to be used in ᴏᴘꜱ.py
 
 
 Hereʼs a small use case to get started:
@@ -109,3 +110,5 @@ Everything is free for academic use in proofs, theorems, abstract algebra etc. a
 I am very open to collaboration, and would love to hear from anyone that makes use of this in general.  (Also, the documentation is severely lacking, so feel free to ask about implementation in the meantime).  Not to mention, I am a pure hobbyist, so please consider any corrections, clarifications, or criticisms as a form of charity.  And it should go without saying that I would be interested in any freelance gigs; especially python optimization, custom type structures for contexts needing flexibility, efficiency, & formal structure, under-the-hood stuff like in miscellaneous_debris.py, or whatever else you can glean from the project.  If what you’re working on is interesting enough, I might do it for free (or cheap enough).  Especially interested in evolution simulators; please share them whether you want to collaborate or not—like how people ask for pictures of dogs on social media.  Any of that on the table, you can reach me at "reputablepseudoscience@gmail.com"
 
 Hope this project gets some mileage by real mathematicians; I’d love to see what you do with it.  And have fun!  It’s less crunchy inside than you’d think.
+
+
