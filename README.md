@@ -107,6 +107,3 @@ Everything is free for academic use in proofs, theorems, abstract algebra etc. a
 I am very open to collaboration, and would love to hear from anyone that makes use of this in general.  (Also, the documentation is severely lacking, so feel free to ask about implementation in the meantime).  Not to mention, I am a pure hobbyist, so please consider any corrections, clarifications, or criticisms as a form of charity.  And it should go without saying that I would be interested in any freelance gigs; especially python optimization, custom type structures for contexts needing flexibility, efficiency, & formal structure, under-the-hood stuff like in miscellaneous_debris.py, or whatever else you can glean from the project.  If what you’re working on is interesting enough, I might do it for free (or cheap enough).  Especially interested in evolution simulators; please share them whether you want to collaborate or not—like how people ask for pictures of dogs on social media.  Any of that on the table, you can reach me at "reputablepseudoscience@gmail.com"
 
 Hope this project gets some mileage by real mathematicians; I’d love to see what you do with it.  And have fun!  It’s less crunchy inside than you’d think.
-
-
-l
