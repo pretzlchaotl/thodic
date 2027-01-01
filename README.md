@@ -30,54 +30,56 @@ f"{<parent directory>}/" + ...
 "thodic/" + ...
 | ★ "futilities/" + ...
 |    |  → Various utility submodules.
-|    |    • "aliases.py"
-|    |      → Nonstandard builtin types as globals named after their .__name__ attributes.  So,
-|    |        types.FunctionType is aliases.function, type(iter(tuple())) is aliases.tuple_iterator, etc..
-|    |    • "functions.py"
-|    |      → Collection of essential math/mathlike functions with a focus on mapping out the
-|    |        combinations and permutations across the overal configuration space of functions.
-|    |    • "miscellaneous_debris.py"
-|    |      → A hodgepodge of various tools and utilities; mostly for development and backend.
-|    |    • "nestedindextensions.py"
-|    |      → Definitions for nested indexing protocol for irregular tree structures.  Enables 
-|    |        expression tuple manipulation/node-access/traversal, and a secret ingredient of the 
-|    |        rewrite engine.
-|    |    • "syntax_tricks.py"
-|    |      → Convenience types which misuse python operators and syntax in creative ways.  Defines
-|    |        the infix type which emulates optimized custom operator definition.
+>>> • "aliases.py"
+>>>   → Nonstandard builtin types as globals named after their .__name__ attributes.  So,
+>>>     types.FunctionType is aliases.function, type(iter(tuple())) is aliases.tuple_iterator, etc..
+>>> • "functions.py"
+>>>   → Collection of essential math/mathlike functions with a focus on mapping out the
+>>>     combinations and permutations across the overal configuration space of functions.
+>>> • "miscellaneous_debris.py"
+>>>   → A hodgepodge of various tools and utilities; mostly for development and backend.
+>>> • "nestedindextensions.py"
+>>>   → Definitions for nested indexing protocol for irregular tree structures.  Enables 
+>>>     expression tuple manipulation/node-access/traversal, and a secret ingredient of the 
+>>>     rewrite engine.
+>>> • "syntax_tricks.py"
+>>>   → Convenience types which misuse python operators and syntax in creative ways.  Defines
+>>>     the infix type which emulates optimized custom operator definition.
 | ★ "abcd/" + ...
 |    |  → Domain system built upon python’s abstract base class and typing features.
-|    |    • "_abcd_.py"
-|    |      → Core definitions for ABCD (Abstract Base Class Domain) structures.
-|    |    • "_numbers_abcd_.py"
-|    |      → Alternative to the numbers module based on ABCDMeta instead of ABCMeta
-|    |    • "_collections_abcd_.py"
-|    |      → Alternative to the collections.abc module based on ABCDMeta instead of ABCMeta
-|    |    • "_mathdomains_abcd_.py"
-|    |      → Imports from the other 3 submodules and makes things more mathematical
-|    |    • "sorting.py"
-|    |      → Defines a modest system for sorting domains into an intuitive hierarchy
-|    |    [† Everything imports directly from thodic.abcd; no need to access the submodules]
+>>> • "_abcd_.py"
+>>>   → Core definitions for ABCD (Abstract Base Class Domain) structures.
+>>> • "_numbers_abcd_.py"
+>>>   → Alternative to the numbers module based on ABCDMeta instead of ABCMeta
+>>> • "_collections_abcd_.py"
+>>>   → Alternative to the collections.abc module based on ABCDMeta instead of ABCMeta
+>>> • "_mathdomains_abcd_.py"
+>>>   → Imports from the other 3 submodules and makes things more mathematical
+>>> • "sorting.py"
+>>>   → Defines a modest system for sorting domains into an intuitive hierarchy
+>>> [† Everything imports directly from thodic.abcd; no need to access the submodules]
 | ★ "operand/" + ...
 |    |  → The primary module.  Optimized and flexible symbolic system for working with mathematical
-|    |       expressions, formulas, equations, etc.  The expression construction is lightning fast, and the 
-|    |       boilerplate is minimal and flexible, while still supporting the standard matematical paradigm.
-|    |    • "ᴋᴇʀɴ.py"
-|    |      → Minimal initializer for the module.  Exists mostly to enable “ from ᴋᴇʀɴ import
-|    |        Unknown, Undefined ” for use in other projects.
-|    |    • "ᴏᴘꜱ.py"
-|    |      → Defines the ‘opjoint’ operator token type and initializes the suite of core operators.
-|    |    • "ᴄᴏʀᴇ.py"
-|    |      → Main engine for the module.  Defines the symbolic expression and operand types, 
-|    |        ‘optupl’ and ‘opstr’.
-|    |    • "ᴛʀᴀɴꜱꜰᴏʀᴍ.py"
-|    |      → Defines the rewrite system, which uses a blend of builtin method object manipulation
-|    |        and proprietary nested-indexing from futilities.nestindextensions for accurate and
-|    |        swift copying and transforming of expression trees.  It was designed with customization
-|    |        and optimization in mind, and it succeeds at both.
-|    |    • "ᴛᴘʟ.py"
-|    |      → Defines the nested tuple type that optupl inherits from.  Very minimal so it may be ported
-|    |        to other projects which handle nested tree structures.
+>>>    expressions, formulas, equations, etc.  The expression construction is lightning fast, and the 
+>>>    boilerplate is minimal and flexible, while still supporting the standard matematical paradigm.
+>>> • "ᴋᴇʀɴ.py"
+>>>   → Minimal initializer for the module.  Exists mostly to enable “ from ᴋᴇʀɴ import
+>>>     Unknown, Undefined ” for use in other projects.
+>>> • "ᴏᴘꜱ.py"
+>>>   → Defines the ‘opjoint’ operator token type and initializes the suite of core operators.
+>>> • "ᴄᴏʀᴇ.py"
+>>>   → Main engine for the module.  Defines the symbolic expression and operand types, 
+>>>     ‘optupl’ and ‘opstr’.
+>>> • "ᴛʀᴀɴꜱꜰᴏʀᴍ.py"
+>>>   → Defines the rewrite system, which uses a blend of builtin method object manipulation
+>>>     and proprietary nested-indexing from futilities.nestindextensions for accurate and
+>>>     swift copying and transforming of expression trees.  It was designed with customization
+>>>     and optimization in mind, and it succeeds at both.
+>>> • "ᴛᴘʟ.py"
+>>>   → Defines the nested tuple type that optupl inherits from.  Very minimal so it may be ported
+>>>     to other projects which handle nested tree structures.
+>>> • "ᴅᴀᴛᴀ.py"
+>>>   → Loads operator data from a .csv file to be used in ᴏᴘꜱ.py
 
 
 Hereʼs a small use case to get started:
